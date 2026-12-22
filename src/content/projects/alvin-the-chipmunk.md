@@ -24,8 +24,14 @@ alvin is a tiny AI coprocessor: a 4×4 grid of multiply-accumulate (MAC) units c
 
 Every clock tick, each MAC unit does three things at the same time:
 
-passes its input number to the unit on its right
-passes its weight to the unit below it
-multiplies the two and adds the result to its running total
+- passes its input number to the unit on its right
+- passes its weight to the unit below it
+- multiplies the two and adds the result to its running total
 
-The numbers ripple through the grid like a wave, and at the end every unit is holding one answer of a matrix multiply. That's basically all a neural network is under the hood: a LOT of matrix multiplies.
+The numbers ripple through the grid like a wave, and at the end every unit is holding one answer of a matrix multiply. That's basically all a neural network is under the hood: a LOT of matrix multiplies (which are good brain exercises tbh)
+
+        weights ↓
+  inputs → [MAC] → [MAC] → [MAC] → [MAC]
+             ↓       ↓       ↓       ↓
+  inputs → [MAC] → [MAC] → [MAC] → [MAC]
+             ...   (4×4 = 16 MACs)
