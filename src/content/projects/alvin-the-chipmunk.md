@@ -18,7 +18,7 @@ anyways...
 
 ![image](/blog-img/alvin-the-chipmunk-1797903687252.png)
 
-What alvin is
+#### What alvin is
 
 alvin is a tiny AI coprocessor: a 4×4 grid of multiply-accumulate (MAC) units called a systolic array. It's the same idea Google used in their first TPU, just wayyy smaller (theirs had 65,536 MACs, mine has 16).
 
