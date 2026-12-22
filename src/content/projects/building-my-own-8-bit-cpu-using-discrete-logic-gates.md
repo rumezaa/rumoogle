@@ -1,9 +1,9 @@
 ---
 title: '8-bit cpu'
 type: 'project'
-headline: 'Building my own 8-bit cpu using discrete logic gates'
+headline: 'trying to biuld at 8-bit cpu but it turned into an ai chip'
 timeline: 'Nov 27'
-searchDescription: 'Unpacking compute, and learning the core of our modern machine + ai chips'
+searchDescription: 'unpacking compute, and learning the core of our modern machine + ai chips'
 date: '2026-11-27'
 tech:
   - 'Verilog'
@@ -54,3 +54,10 @@ Scale that up into a tiny systolic array (a grid of MAC units, the same idea ins
 ### What I'm trying to get out of this
 
 I think as our technology has become more ingrained into the naturalness of our routines, the next big thing will be to make all of these interactions we have with intelligent systems *come alive*. I dream of working at the companies that are making that possible right now, but I realized the current technical proficiency I have doesn't even let me scrape the surface of what it means to be an engineer at these companies. I hope by seeing this project through end to end I'll be able to learn a system, a process, and then be able to judge what I enjoyed most. 🙃
+
+<!-- update: 2026-12-21 | change in pace -->
+hi ok testing out this thread update for the very first time wooo hoo
+
+The CPU build turned into a pluggable AI compressor 
+
+Hate when that happens! - I'm gonna make a new post for it
